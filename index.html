@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickList - Compras da semana</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="ph-fill ph-list-checks"></i>
+                <h1>quicklist</h1>
+            </div>
+            
+            <a href="#" class="back-link">
+                <i class="ph ph-arrow-left"></i>
+                Voltar
+            </a>
+            
+            <h2>Compras da semana</h2>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="new-item-input" placeholder="Adicione um novo item">
+                <button id="add-item-btn">Adicionar item</button>
+            </div>
+
+            <ul id="shopping-list">
+                <!-- Items will be added here dynamically -->
+                <!-- Example item for structure reference -->
+                <!-- 
+                <li class="list-item">
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" id="item-1">
+                        <label for="item-1" class="custom-checkbox">
+                            <i class="ph-bold ph-check"></i>
+                        </label>
+                    </div>
+                    <span class="item-name">Pão de forma</span>
+                    <button class="delete-btn" aria-label="Remover item">
+                        <i class="ph ph-trash"></i>
+                    </button>
+                </li> 
+                -->
+            </ul>
+        </main>
+
+        <div id="notification" class="notification hidden">
+            <div class="notification-content">
+                <i class="ph-fill ph-warning-circle"></i>
+                <span>O item foi removido da lista</span>
+            </div>
+            <button class="close-notification" aria-label="Fechar notificação">
+                <i class="ph ph-x"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
